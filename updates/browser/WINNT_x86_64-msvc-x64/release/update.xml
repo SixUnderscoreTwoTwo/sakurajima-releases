@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<updates>
+  <update type="minor" displayVersion="1.0" appVersion="1.0" platformVersion="161.0" buildID="20261201073518" detailsURL="https://github.com/SixUnderscoreTwoTwo/sakurajima-releases/releases/tag/v1.0">
+    <patch type="complete" URL="https://github.com/SixUnderscoreTwoTwo/sakurajima-releases/releases/download/v1.0/sakurajima-1.0-windows.mar" hashFunction="sha512" hashValue="244e0f3d8d0405090db1eca9efaa044b84b5bb4583ec9eb022c7dbc2fcc5a3f9e2759379949f55c82533b4e714e8faf9cbd89ac72fb2601f816d224216da9c95" size="106989159"/>
+  </update>
+</updates>
